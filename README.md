@@ -42,6 +42,7 @@ Every entry in this repository is produced end-to-end from a single local agent 
 | Chalte Chalte | Ishaan, Manohar Shetty, Pritha Mazumdar, Shweta Pandit, Sonali Bhatawdekar, Udbhav | Mohabbatein (Original Motion Picture Soundtrack) | [Download `.lrc`](lyrics/Chalte%20Chalte%20-%20Ishaan%2C%20Manohar%20Shetty%2C%20Pritha%20Mazumdar%2C%20Shweta%20Pandit%2C%20Sonali%20Bhatawdekar%2C%20Udbhav.lrc) |
 | Khukumonir Be (From "Maya Satya Bhram") | Lagnajita Chakraborty, Tamal Kanti Halder, Pralay Sarkar | Khukumonir Be (From "Maya Satya Bhram") | [Download `.lrc`](lyrics/Khukumonir%20Be%20%28From%20Maya%20Satya%20Bhram%29%20-%20Lagnajita%20Chakraborty%2C%20Tamal%20Kanti%20Halder%2C%20Pralay%20Sarkar.lrc) |
 | Bujheo Bojhona | Rishi Panda | Bujheo Bojhona | [Download `.lrc`](lyrics/Bujheo%20Bojhona%20-%20Rishi%20Panda.lrc) |
+| Amar Mon Maney Na | Arindom | Rnt Project Chapter II | [Download `.lrc`](lyrics/Amar%20Mon%20Maney%20Na%20-%20Arindom.lrc) |
 
 ---
 
