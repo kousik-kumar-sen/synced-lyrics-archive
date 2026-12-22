@@ -43,6 +43,7 @@ Every entry in this repository is produced end-to-end from a single local agent 
 | Khukumonir Be (From "Maya Satya Bhram") | Lagnajita Chakraborty, Tamal Kanti Halder, Pralay Sarkar | Khukumonir Be (From "Maya Satya Bhram") | [Download `.lrc`](lyrics/Khukumonir%20Be%20%28From%20Maya%20Satya%20Bhram%29%20-%20Lagnajita%20Chakraborty%2C%20Tamal%20Kanti%20Halder%2C%20Pralay%20Sarkar.lrc) |
 | Bujheo Bojhona | Rishi Panda | Bujheo Bojhona | [Download `.lrc`](lyrics/Bujheo%20Bojhona%20-%20Rishi%20Panda.lrc) |
 | Amar Mon Maney Na | Arindom | Rnt Project Chapter II | [Download `.lrc`](lyrics/Amar%20Mon%20Maney%20Na%20-%20Arindom.lrc) |
+| Ar Kaj Ki Amar Kashi (From "Sadhak Bamakhyapa") [feat. Ramprasad Sen] | Manomay Bhattacharjee, Indraadip Dasgupta | Sadhak Bamakhyapa (Original Motion Picture Soundtrack) | [Download `.lrc`](lyrics/Ar%20Kaj%20Ki%20Amar%20Kashi%20%28From%20Sadhak%20Bamakhyapa%29%20%5Bfeat.%20Ramprasad%20Sen%5D%20-%20Manomay%20Bhattacharjee%2C%20Indraadip%20Dasgupta.lrc) |
 
 ---
 
