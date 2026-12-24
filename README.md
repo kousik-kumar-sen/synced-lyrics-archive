@@ -44,6 +44,7 @@ Every entry in this repository is produced end-to-end from a single local agent 
 | Bujheo Bojhona | Rishi Panda | Bujheo Bojhona | [Download `.lrc`](lyrics/Bujheo%20Bojhona%20-%20Rishi%20Panda.lrc) |
 | Amar Mon Maney Na | Arindom | Rnt Project Chapter II | [Download `.lrc`](lyrics/Amar%20Mon%20Maney%20Na%20-%20Arindom.lrc) |
 | Ar Kaj Ki Amar Kashi (From "Sadhak Bamakhyapa") [feat. Ramprasad Sen] | Manomay Bhattacharjee, Indraadip Dasgupta | Sadhak Bamakhyapa (Original Motion Picture Soundtrack) | [Download `.lrc`](lyrics/Ar%20Kaj%20Ki%20Amar%20Kashi%20%28From%20Sadhak%20Bamakhyapa%29%20%5Bfeat.%20Ramprasad%20Sen%5D%20-%20Manomay%20Bhattacharjee%2C%20Indraadip%20Dasgupta.lrc) |
+| Age Jodi Paitam Tomare | Deepmoy Das | Montare | [Download `.lrc`](lyrics/Age%20Jodi%20Paitam%20Tomare%20-%20Deepmoy%20Das.lrc) |
 
 ---
 
